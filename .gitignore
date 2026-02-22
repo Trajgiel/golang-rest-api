@@ -1,0 +1,69 @@
+# Compiled output / Бинарники Go
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/dist
+/build
+
+# Dependencies / Зависимости
+vendor/
+go.work
+
+# Logs / Логи
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS generated files / Файлы ОС
+.DS_Store
+Thumbs.db
+
+# Tests / Тесты
+/coverage
+/.nyc_output
+*.test
+coverage.out
+testdata/
+
+# IDEs and editors / IDE
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Environment variables / Переменные окружения
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+.env
+
+# Temp directories / Временные файлы
+.temp
+.tmp
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
